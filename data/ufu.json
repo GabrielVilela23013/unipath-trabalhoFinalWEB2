@@ -1,0 +1,5784 @@
+[
+  {
+    "key": "ag",
+    "targets": {"elective": 180, "complementary": 100},
+    "name": "Agronomia",
+    "version": "2022-2",
+    "source": "https://www.iciag.ufu.br/system/files/conteudo/curriculo_agronomia-monte_carmelo_-_versao_2022-2.pdf",
+    "note": "Integralização: 4.135 h, incluindo 180 h optativas e 100 h complementares.",
+    "subjects": [
+      {
+        "code": "FAMAT39111",
+        "name": "Matemática I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT39111"
+      },
+      {
+        "code": "FECIV39104",
+        "name": "Desenho Técnico",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FECIV39104"
+      },
+      {
+        "code": "ICIAG33103",
+        "name": "Biologia Celular",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33103"
+      },
+      {
+        "code": "ICIAG33104",
+        "name": "Introdução à Agronomia",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33104"
+      },
+      {
+        "code": "ICIAG33105",
+        "name": "Zoologia Geral",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33105"
+      },
+      {
+        "code": "IQUFU39105",
+        "name": "Química Geral e Analítica",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IQUFU39105"
+      },
+      {
+        "code": "FAMAT39208",
+        "name": "Matemática II",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39111"
+        ],
+        "rule": "",
+        "ref": "FAMAT39208"
+      },
+      {
+        "code": "FECIV39201",
+        "name": "Geomática I",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39111",
+          "FECIV39104"
+        ],
+        "rule": "",
+        "ref": "FECIV39201"
+      },
+      {
+        "code": "ICIAG33202",
+        "name": "Metodologia Científica",
+        "period": 2,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33202"
+      },
+      {
+        "code": "ICIAG33203",
+        "name": "Morfologia Vegetal",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33103"
+        ],
+        "rule": "",
+        "ref": "ICIAG33203"
+      },
+      {
+        "code": "INFIS39204",
+        "name": "Física",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "INFIS39204"
+      },
+      {
+        "code": "IQUFU39203",
+        "name": "Química Orgânica",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IQUFU39203"
+      },
+      {
+        "code": "FAMAT39305",
+        "name": "Estatística",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39111"
+        ],
+        "rule": "",
+        "ref": "FAMAT39305"
+      },
+      {
+        "code": "FECIV39301",
+        "name": "Geomática II",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV39201"
+        ],
+        "rule": "",
+        "ref": "FECIV39301"
+      },
+      {
+        "code": "IBTEC39304",
+        "name": "Bioquímica",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IQUFU39203"
+        ],
+        "rule": "",
+        "ref": "IBTEC39304"
+      },
+      {
+        "code": "ICIAG33305",
+        "name": "Ecologia Agrícola",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33305"
+      },
+      {
+        "code": "ICIAG33306",
+        "name": "Sistemática Vegetal",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33203"
+        ],
+        "rule": "",
+        "ref": "ICIAG33306"
+      },
+      {
+        "code": "IGUFU39309",
+        "name": "Sensoriamento Remoto Aplicado à Agricultura",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39309"
+      },
+      {
+        "code": "IGUFU39310",
+        "name": "Geologia e Mineralogia",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39310"
+      },
+      {
+        "code": "FECIV39402",
+        "name": "Construções Rurais",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV39104"
+        ],
+        "rule": "",
+        "ref": "FECIV39402"
+      },
+      {
+        "code": "IBTEC39402",
+        "name": "Genética na Agropecuária",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33103"
+        ],
+        "rule": "",
+        "ref": "IBTEC39402"
+      },
+      {
+        "code": "ICIAG33405",
+        "name": "Meteorologia Agrícola",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "INFIS39204"
+        ],
+        "rule": "",
+        "ref": "ICIAG33405"
+      },
+      {
+        "code": "ICIAG33406",
+        "name": "Microbiologia Agrícola",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IBTEC39304",
+          "ICIAG33103"
+        ],
+        "rule": "",
+        "ref": "ICIAG33406"
+      },
+      {
+        "code": "ICIAG33407",
+        "name": "Gênese, Morfologia e Classificação do Solo",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU39310"
+        ],
+        "rule": "",
+        "ref": "ICIAG33407"
+      },
+      {
+        "code": "ICIAG33408",
+        "name": "Fisiologia Vegetal",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IBTEC39304",
+          "ICIAG33203"
+        ],
+        "rule": "",
+        "ref": "ICIAG33408"
+      },
+      {
+        "code": "ICIAG39010",
+        "name": "Experimentação Agrícola",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39305"
+        ],
+        "rule": "",
+        "ref": "ICIAG39010"
+      },
+      {
+        "code": "FECIV39523",
+        "name": "Hidráulica Agrícola",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39111",
+          "INFIS39204"
+        ],
+        "rule": "",
+        "ref": "FECIV39523"
+      },
+      {
+        "code": "IBTEC39501",
+        "name": "Biotecnologia",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "IBTEC39304",
+          "IBTEC39402"
+        ],
+        "rule": "",
+        "ref": "IBTEC39501"
+      },
+      {
+        "code": "ICIAG33505",
+        "name": "Física do Solo",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33407"
+        ],
+        "rule": "",
+        "ref": "ICIAG33505"
+      },
+      {
+        "code": "ICIAG33506",
+        "name": "Fitopatologia Geral",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33406"
+        ],
+        "rule": "",
+        "ref": "ICIAG33506"
+      },
+      {
+        "code": "ICIAG33507",
+        "name": "Máquinas e Mecanização Agrícola",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33405"
+        ],
+        "rule": "",
+        "ref": "ICIAG33507"
+      },
+      {
+        "code": "ICIAG33508",
+        "name": "Melhoramento de Plantas",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IBTEC39402",
+          "ICIAG33408"
+        ],
+        "rule": "",
+        "ref": "ICIAG33508"
+      },
+      {
+        "code": "ICIAG33509",
+        "name": "Zootecnia I",
+        "period": 5,
+        "hours": 75,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33105"
+        ],
+        "rule": "",
+        "ref": "ICIAG33509"
+      },
+      {
+        "code": "ICIAG33604",
+        "name": "Entomologia e Acarologia Geral",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33105"
+        ],
+        "rule": "",
+        "ref": "ICIAG33604"
+      },
+      {
+        "code": "ICIAG33605",
+        "name": "Fertilidade do Solo e Nutrição de Plantas",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33408",
+          "ICIAG33505",
+          "IQUFU39105"
+        ],
+        "rule": "",
+        "ref": "ICIAG33605"
+      },
+      {
+        "code": "ICIAG33606",
+        "name": "Fitopatologia Aplicada",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33506"
+        ],
+        "rule": "",
+        "ref": "ICIAG33606"
+      },
+      {
+        "code": "ICIAG33607",
+        "name": "Gestão Ambiental na Agricultura",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33305"
+        ],
+        "rule": "",
+        "ref": "ICIAG33607"
+      },
+      {
+        "code": "ICIAG33608",
+        "name": "Introdução ao Trabalho de Conclusão de Curso",
+        "period": 6,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33202",
+          "ICIAG39010"
+        ],
+        "rule": "",
+        "ref": "ICIAG33608"
+      },
+      {
+        "code": "ICIAG33609",
+        "name": "Zootecnia II",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33509"
+        ],
+        "rule": "",
+        "ref": "ICIAG33609"
+      },
+      {
+        "code": "ICIAG33610",
+        "name": "Irrigação e Drenagem",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV39523",
+          "ICIAG33405"
+        ],
+        "rule": "",
+        "ref": "ICIAG33610"
+      },
+      {
+        "code": "ICIAG33705",
+        "name": "Entomologia Aplicada",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33604"
+        ],
+        "rule": "",
+        "ref": "ICIAG33705"
+      },
+      {
+        "code": "ICIAG33706",
+        "name": "Forragicultura",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33605"
+        ],
+        "rule": "",
+        "ref": "ICIAG33706"
+      },
+      {
+        "code": "ICIAG33707",
+        "name": "Manejo e Conservação do Solo e da Água",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33505",
+          "ICIAG33507"
+        ],
+        "rule": "",
+        "ref": "ICIAG33707"
+      },
+      {
+        "code": "ICIAG33708",
+        "name": "Nutrição Animal",
+        "period": 7,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [
+          "IBTEC39304",
+          "ICIAG33509",
+          "ICIAG33609"
+        ],
+        "rule": "",
+        "ref": "ICIAG33708"
+      },
+      {
+        "code": "ICIAG33709",
+        "name": "Propagação de Plantas",
+        "period": 7,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33408"
+        ],
+        "rule": "",
+        "ref": "ICIAG33709"
+      },
+      {
+        "code": "ICIAG33710",
+        "name": "Plantas Daninhas",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33605"
+        ],
+        "rule": "",
+        "ref": "ICIAG33710"
+      },
+      {
+        "code": "ICIAG33711",
+        "name": "Silvicultura",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33605"
+        ],
+        "rule": "",
+        "ref": "ICIAG33711"
+      },
+      {
+        "code": "IERI39701",
+        "name": "Economia Rural",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39305"
+        ],
+        "rule": "",
+        "ref": "IERI39701"
+      },
+      {
+        "code": "ICIAG33807",
+        "name": "Culturas Agrícolas I (milho, sorgo e cana-de-açúcar)",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33710"
+        ],
+        "rule": "",
+        "ref": "ICIAG33807"
+      },
+      {
+        "code": "ICIAG33808",
+        "name": "Culturas Agrícolas II (soja e feijão comum)",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33710"
+        ],
+        "rule": "",
+        "ref": "ICIAG33808"
+      },
+      {
+        "code": "ICIAG33809",
+        "name": "Culturas Agrícolas III (algodoeiro e cafeeiro)",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33710"
+        ],
+        "rule": "",
+        "ref": "ICIAG33809"
+      },
+      {
+        "code": "ICIAG33810",
+        "name": "Floricultura",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33508",
+          "ICIAG33606",
+          "ICIAG33705"
+        ],
+        "rule": "",
+        "ref": "ICIAG33810"
+      },
+      {
+        "code": "ICIAG33811",
+        "name": "Fruticultura",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33709"
+        ],
+        "rule": "",
+        "ref": "ICIAG33811"
+      },
+      {
+        "code": "ICIAG33812",
+        "name": "Olericultura I",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33508",
+          "ICIAG33606",
+          "ICIAG33705"
+        ],
+        "rule": "",
+        "ref": "ICIAG33812"
+      },
+      {
+        "code": "ICIAG33813",
+        "name": "Produção e Tecnologia de Sementes",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IBTEC39402",
+          "ICIAG33408"
+        ],
+        "rule": "",
+        "ref": "ICIAG33813"
+      },
+      {
+        "code": "FAGEN39902",
+        "name": "Administração e Projetos Agropecuários",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IERI39701"
+        ],
+        "rule": "",
+        "ref": "FAGEN39902"
+      },
+      {
+        "code": "ICIAG33903",
+        "name": "Ética e Legislação na Agronomia",
+        "period": 9,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "Carga Horária Vencida 2220",
+        "ref": "ICIAG33903",
+        "minHours": 2220
+      },
+      {
+        "code": "ICIAG33904",
+        "name": "Extensão e Sociologia Rural",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "Co-Requisito FAGEN39902 - Administração e Projetos Agropecuários",
+        "ref": "ICIAG33904",
+        "corequisite": "FAGEN39902"
+      },
+      {
+        "code": "ICIAG33905",
+        "name": "Olericultura II",
+        "period": 9,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33508",
+          "ICIAG33606",
+          "ICIAG33705"
+        ],
+        "rule": "",
+        "ref": "ICIAG33905"
+      },
+      {
+        "code": "ICIAG33906",
+        "name": "Tecnologia de Aplicação de Produtos Fitossanitários",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33710"
+        ],
+        "rule": "",
+        "ref": "ICIAG33906"
+      },
+      {
+        "code": "FACOM39532",
+        "name": "Introdução à Programação de Computadores",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39532"
+      },
+      {
+        "code": "FAGEN39050",
+        "name": "Empreendedorismo",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FAGEN39050"
+      },
+      {
+        "code": "FAGEN39531",
+        "name": "Gestão Empresarial",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FAGEN39531"
+      },
+      {
+        "code": "ICIAG39021",
+        "name": "Agroecologia",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39021"
+      },
+      {
+        "code": "ICIAG39022",
+        "name": "Armazenamento e Conservação de Produtos Vegetais",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "FAMAT39208",
+          "ICIAG33405",
+          "ICIAG33705"
+        ],
+        "rule": "",
+        "ref": "ICIAG39022"
+      },
+      {
+        "code": "ICIAG39023",
+        "name": "Avaliações e Perícias Rurais",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39023"
+      },
+      {
+        "code": "ICIAG39024",
+        "name": "Culturas Agrícolas IV (arroz e trigo)",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33710"
+        ],
+        "rule": "",
+        "ref": "ICIAG39024"
+      },
+      {
+        "code": "ICIAG39025",
+        "name": "Culturas Agrícolas V (mandioca e canola)",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33606",
+          "ICIAG33705",
+          "ICIAG33710"
+        ],
+        "rule": "",
+        "ref": "ICIAG39025"
+      },
+      {
+        "code": "ICIAG39026",
+        "name": "Culturas Agrícolas VI (amendoim, girassol e plantas de cobertura)",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33506",
+          "ICIAG33604",
+          "ICIAG33605"
+        ],
+        "rule": "",
+        "ref": "ICIAG39026"
+      },
+      {
+        "code": "ICIAG39027",
+        "name": "Eficiência Energética de Sistemas de Irrigação de Pressurizados",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33610"
+        ],
+        "rule": "",
+        "ref": "ICIAG39027"
+      },
+      {
+        "code": "ICIAG39028",
+        "name": "Eletrificação Rural",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "FECIV39402",
+          "INFIS39204"
+        ],
+        "rule": "",
+        "ref": "ICIAG39028"
+      },
+      {
+        "code": "ICIAG39029",
+        "name": "Manejo Integrado de Pragas",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33705"
+        ],
+        "rule": "",
+        "ref": "ICIAG39029"
+      },
+      {
+        "code": "ICIAG39030",
+        "name": "Paisagismo e Jardinagem",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39030"
+      },
+      {
+        "code": "ICIAG39031",
+        "name": "Sistemas de Secagem e Aeração de Grãos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "FAMAT39208",
+          "ICIAG33405"
+        ],
+        "rule": "",
+        "ref": "ICIAG39031"
+      },
+      {
+        "code": "ICIAG39032",
+        "name": "Tecnologia de Produtos Agropecuários",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IBTEC39304"
+        ],
+        "rule": "",
+        "ref": "ICIAG39032"
+      },
+      {
+        "code": "ICIAG39033",
+        "name": "Hidrologia de Bacias Hidrográficas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "FECIV39523",
+          "ICIAG33405"
+        ],
+        "rule": "",
+        "ref": "ICIAG39033"
+      },
+      {
+        "code": "ICIAG39034",
+        "name": "Recuperação de Áreas Degradadas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33707"
+        ],
+        "rule": "",
+        "ref": "ICIAG39034"
+      },
+      {
+        "code": "ICIAG39035",
+        "name": "Sistemas Agroflorestais",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39035"
+      },
+      {
+        "code": "ICIAG39036",
+        "name": "Ensaios e Ergonomia de Máquinas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33507"
+        ],
+        "rule": "",
+        "ref": "ICIAG39036"
+      },
+      {
+        "code": "ICIAG39108",
+        "name": "Adubos e Adubação",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33605"
+        ],
+        "rule": "",
+        "ref": "ICIAG39108"
+      },
+      {
+        "code": "ICIAG39109",
+        "name": "Agricultura de Precisão",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33507"
+        ],
+        "rule": "",
+        "ref": "ICIAG39109"
+      },
+      {
+        "code": "ICIAG39111",
+        "name": "Culturas de Tecidos Vegetais",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33408"
+        ],
+        "rule": "",
+        "ref": "ICIAG39111"
+      },
+      {
+        "code": "ICIAG39112",
+        "name": "Nematologia Agrícola",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33506"
+        ],
+        "rule": "",
+        "ref": "ICIAG39112"
+      },
+      {
+        "code": "ICIAG39113",
+        "name": "Plantas Medicinais e Aromáticas",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33408"
+        ],
+        "rule": "",
+        "ref": "ICIAG39113"
+      },
+      {
+        "code": "ICIAG39114",
+        "name": "Química do Solo",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33605"
+        ],
+        "rule": "",
+        "ref": "ICIAG39114"
+      },
+      {
+        "code": "ICIAG39115",
+        "name": "Sanidade de Sementes",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33506"
+        ],
+        "rule": "",
+        "ref": "ICIAG39115"
+      },
+      {
+        "code": "ICIAG39116",
+        "name": "Sistemas de Cultivo",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [
+          "ICIAG33707"
+        ],
+        "rule": "",
+        "ref": "ICIAG39116"
+      },
+      {
+        "code": "LIBRAS01",
+        "name": "Língua Brasileira de Sinais - Libras I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "LIBRAS01"
+      },
+      {
+        "code": "ICIAG33908",
+        "name": "Estágio Supervisionado",
+        "period": 10,
+        "hours": 180,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "Carga Horária Vencida 3300",
+        "ref": "ICIAG33908",
+        "minHours": 3300
+      },
+      {
+        "code": "ICIAG33201",
+        "name": "Atividades Curriculares de Extensão I - Comunicação",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33201"
+      },
+      {
+        "code": "ICIAG33304",
+        "name": "Atividades Curriculares de Extensão II - Cultura",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33304"
+      },
+      {
+        "code": "ICIAG33404",
+        "name": "Atividades Curriculares de Extensão III - Direitos Humanos e Justiça",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33404"
+      },
+      {
+        "code": "ICIAG33504",
+        "name": "Atividades Curriculares de Extensão IV - Saúde",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33504"
+      },
+      {
+        "code": "ICIAG33603",
+        "name": "Atividades Curriculares de Extensão V - Meio Ambiente",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33603"
+      },
+      {
+        "code": "ICIAG33704",
+        "name": "Atividades Curriculares de Extensão VI - Educação",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33704"
+      },
+      {
+        "code": "ICIAG33806",
+        "name": "Atividades Curriculares de Extensão VII - Tecnologia e Produção",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33806"
+      },
+      {
+        "code": "ICIAG33902",
+        "name": "Atividades Curriculares de Extensão VIII - Trabalho",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG33902"
+      },
+      {
+        "code": "ICIAG33907",
+        "name": "Trabalho de Conclusão de Curso",
+        "period": null,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG33608"
+        ],
+        "rule": "Carga Horária Vencida 3300",
+        "ref": "ICIAG33907",
+        "minHours": 3300
+      }
+    ],
+    "verification": {
+      "date": "08/12/2026",
+      "label": "PPC e transição curricular",
+      "url": "https://www.iciag.ufu.br/graduacao/agronomia-monte-carmelo/projeto-pedagogico"
+    }
+  },
+  {
+    "key": "ge",
+    "targets": {"elective": 120, "complementary": 90},
+    "name": "Geologia",
+    "version": "2022-1A",
+    "source": "https://igesc.ufu.br/system/files/conteudo/disciplinas_codigo_nome_equivalencias_curriculo_versao_2022_1a.pdf",
+    "note": "Integralização: 4.260 h. Consulte a distribuição das cargas e as equivalências no relatório oficial.",
+    "subjects": [
+      {
+        "code": "FAMAT32103",
+        "name": "Cálculo Diferencial e Integral I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT32103"
+      },
+      {
+        "code": "IGUFU32105",
+        "name": "Introdução às Técnicas de Campo",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32105"
+      },
+      {
+        "code": "IGUFU32205",
+        "name": "Mineralogia I",
+        "period": 1,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32205"
+      },
+      {
+        "code": "IGUFU34102",
+        "name": "Geologia Geral I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34102"
+      },
+      {
+        "code": "IGUFU34606",
+        "name": "Métodos de Pesquisa em Geologia",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34606"
+      },
+      {
+        "code": "IQUFU39104",
+        "name": "Química Geral",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IQUFU39104"
+      },
+      {
+        "code": "FAMAT32204",
+        "name": "Cálculo Diferencial e Integral II",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT32103"
+        ],
+        "rule": "",
+        "ref": "FAMAT32204"
+      },
+      {
+        "code": "IGUFU32404",
+        "name": "Sedimentologia",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32105",
+          "IGUFU32205",
+          "IGUFU34102"
+        ],
+        "rule": "",
+        "ref": "IGUFU32404"
+      },
+      {
+        "code": "IGUFU34202",
+        "name": "Geologia Geral II",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34102"
+        ],
+        "rule": "",
+        "ref": "IGUFU34202"
+      },
+      {
+        "code": "IGUFU34203",
+        "name": "Mineralogia II",
+        "period": 2,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32205"
+        ],
+        "rule": "",
+        "ref": "IGUFU34203"
+      },
+      {
+        "code": "INFIS32202",
+        "name": "Física I",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "INFIS32202"
+      },
+      {
+        "code": "IQUFU32201",
+        "name": "Físico-Química",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IQUFU39104"
+        ],
+        "rule": "",
+        "ref": "IQUFU32201"
+      },
+      {
+        "code": "FAMAT31021",
+        "name": "Geometria Analítica",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT31021"
+      },
+      {
+        "code": "FAMAT39010",
+        "name": "Estatística",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT39010"
+      },
+      {
+        "code": "FECIV39001",
+        "name": "Topografia e Geodésia",
+        "period": 3,
+        "hours": 75,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FECIV39001"
+      },
+      {
+        "code": "IGUFU32504",
+        "name": "Petrologia Sedimentar",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32504"
+      },
+      {
+        "code": "IGUFU32508",
+        "name": "Petrologia Ígnea",
+        "period": 3,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34203"
+        ],
+        "rule": "",
+        "ref": "IGUFU32508"
+      },
+      {
+        "code": "INFIS32301",
+        "name": "Física II",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "INFIS32202"
+        ],
+        "rule": "",
+        "ref": "INFIS32301"
+      },
+      {
+        "code": "IGUFU34402",
+        "name": "Biologia Aplicada às Geociências",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34402"
+      },
+      {
+        "code": "IGUFU34403",
+        "name": "Fotogrametria e Fotointerpretação Aplicadas à Geologia",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV39001",
+          "IGUFU32504",
+          "IGUFU32508"
+        ],
+        "rule": "",
+        "ref": "IGUFU34403"
+      },
+      {
+        "code": "IGUFU34404",
+        "name": "Geomorfologia",
+        "period": 4,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34202"
+        ],
+        "rule": "",
+        "ref": "IGUFU34404"
+      },
+      {
+        "code": "IGUFU34405",
+        "name": "Petrologia Metamórfica",
+        "period": 4,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32504",
+          "IGUFU32508"
+        ],
+        "rule": "",
+        "ref": "IGUFU34405"
+      },
+      {
+        "code": "INFIS32401",
+        "name": "Física III",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "INFIS32301"
+        ],
+        "rule": "",
+        "ref": "INFIS32401"
+      },
+      {
+        "code": "IQUFU34406",
+        "name": "Química Analítica",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IQUFU39104"
+        ],
+        "rule": "",
+        "ref": "IQUFU34406"
+      },
+      {
+        "code": "IGUFU32106",
+        "name": "Fundamentos Socioeconômicos e Ética",
+        "period": 5,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32106"
+      },
+      {
+        "code": "IGUFU32606",
+        "name": "Geologia Estrutural",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32105",
+          "IGUFU34102"
+        ],
+        "rule": "",
+        "ref": "IGUFU32606"
+      },
+      {
+        "code": "IGUFU34502",
+        "name": "Desenho Geológico",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32105"
+        ],
+        "rule": "",
+        "ref": "IGUFU34502"
+      },
+      {
+        "code": "IGUFU34503",
+        "name": "Estratigrafia I",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32504"
+        ],
+        "rule": "",
+        "ref": "IGUFU34503"
+      },
+      {
+        "code": "IGUFU34505",
+        "name": "Pedologia",
+        "period": 5,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34404"
+        ],
+        "rule": "",
+        "ref": "IGUFU34505"
+      },
+      {
+        "code": "IGUFU34903",
+        "name": "Paleontologia Aplicada",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34504"
+        ],
+        "rule": "",
+        "ref": "IGUFU34903"
+      },
+      {
+        "code": "IGUFU32607",
+        "name": "Geofísica I",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT32204"
+        ],
+        "rule": "",
+        "ref": "IGUFU32607"
+      },
+      {
+        "code": "IGUFU34504",
+        "name": "Paleontologia Geral",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34402"
+        ],
+        "rule": "",
+        "ref": "IGUFU34504"
+      },
+      {
+        "code": "IGUFU34602",
+        "name": "Estratigrafia II",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34503"
+        ],
+        "rule": "",
+        "ref": "IGUFU34602"
+      },
+      {
+        "code": "IGUFU34603",
+        "name": "Geoquímica",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34603"
+      },
+      {
+        "code": "IGUFU34604",
+        "name": "Geotectônica",
+        "period": 6,
+        "hours": 75,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32606",
+          "IGUFU34405"
+        ],
+        "rule": "",
+        "ref": "IGUFU34604"
+      },
+      {
+        "code": "IGUFU34605",
+        "name": "Hidrogeologia",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34605"
+      },
+      {
+        "code": "IGUFU34607",
+        "name": "Processamento Digital e Interpretação de Imagens de Sensoriamento Remoto Aplicados à Geologia",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32606",
+          "IGUFU34403"
+        ],
+        "rule": "",
+        "ref": "IGUFU34607"
+      },
+      {
+        "code": "IGUFU34702",
+        "name": "Geofísica II",
+        "period": 7,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32607"
+        ],
+        "rule": "",
+        "ref": "IGUFU34702"
+      },
+      {
+        "code": "IGUFU34703",
+        "name": "Geologia do Brasil",
+        "period": 7,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34503",
+          "IGUFU34604"
+        ],
+        "rule": "",
+        "ref": "IGUFU34703"
+      },
+      {
+        "code": "IGUFU34704",
+        "name": "Geologia Histórica",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34503",
+          "IGUFU34604"
+        ],
+        "rule": "",
+        "ref": "IGUFU34704"
+      },
+      {
+        "code": "IGUFU34705",
+        "name": "Geoprocessamento Aplicado à Geologia",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32607",
+          "IGUFU34603",
+          "IGUFU34607"
+        ],
+        "rule": "",
+        "ref": "IGUFU34705"
+      },
+      {
+        "code": "IGUFU34706",
+        "name": "Mapeamento Geológico I",
+        "period": 7,
+        "hours": 120,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32606",
+          "IGUFU34502",
+          "IGUFU34504",
+          "IGUFU34602"
+        ],
+        "rule": "",
+        "ref": "IGUFU34706"
+      },
+      {
+        "code": "IGUFU32611",
+        "name": "Geologia de Engenharia",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34605"
+        ],
+        "rule": "",
+        "ref": "IGUFU32611"
+      },
+      {
+        "code": "IGUFU34802",
+        "name": "Geologia Econômica I",
+        "period": 8,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34703",
+          "IGUFU34704"
+        ],
+        "rule": "",
+        "ref": "IGUFU34802"
+      },
+      {
+        "code": "IGUFU34803",
+        "name": "Mapeamento Geológico II",
+        "period": 8,
+        "hours": 120,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34604",
+          "IGUFU34706"
+        ],
+        "rule": "",
+        "ref": "IGUFU34803"
+      },
+      {
+        "code": "IGUFU34804",
+        "name": "Prospecção e Pesquisa Mineral I",
+        "period": 8,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34602",
+          "IGUFU34604",
+          "IGUFU34702"
+        ],
+        "rule": "",
+        "ref": "IGUFU34804"
+      },
+      {
+        "code": "IGUFU34805",
+        "name": "Recursos Energéticos",
+        "period": 8,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34503"
+        ],
+        "rule": "",
+        "ref": "IGUFU34805"
+      },
+      {
+        "code": "IGUFU32806",
+        "name": "Geologia Ambiental",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32806"
+      },
+      {
+        "code": "IGUFU34901",
+        "name": "Geologia Econômica II",
+        "period": 9,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34802"
+        ],
+        "rule": "",
+        "ref": "IGUFU34901"
+      },
+      {
+        "code": "IGUFU34902",
+        "name": "Lavra e Beneficiamento de Minérios",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34804"
+        ],
+        "rule": "",
+        "ref": "IGUFU34902"
+      },
+      {
+        "code": "IGUFU34904",
+        "name": "Prospecção e Pesquisa Mineral II",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34804"
+        ],
+        "rule": "",
+        "ref": "IGUFU34904"
+      },
+      {
+        "code": "GAC027",
+        "name": "Topografia de Minas e Industrial",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAC027"
+      },
+      {
+        "code": "GAC029",
+        "name": "Mecânica dos Fluidos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAC029"
+      },
+      {
+        "code": "GAC030",
+        "name": "Mecânica dos Solos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAC030"
+      },
+      {
+        "code": "GAC038",
+        "name": "Administração",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAC038"
+      },
+      {
+        "code": "GAC055",
+        "name": "Fotogrametria Digital",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAC055"
+      },
+      {
+        "code": "GCI037",
+        "name": "Hidrologia Aplicada",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GCI037"
+      },
+      {
+        "code": "GSI502",
+        "name": "Introdução à Programação de Computadores",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI502"
+      },
+      {
+        "code": "GSI532",
+        "name": "Fundamentos de Marketing",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI532"
+      },
+      {
+        "code": "ICIAG32505",
+        "name": "Hidrologia de Bacias Hidrográficas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32505"
+      },
+      {
+        "code": "IGUFU32012",
+        "name": "Redação Científica",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32012"
+      },
+      {
+        "code": "IGUFU32013",
+        "name": "Geologia do Diamante",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32013"
+      },
+      {
+        "code": "IGUFU32014",
+        "name": "Minerografia",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34901"
+        ],
+        "rule": "",
+        "ref": "IGUFU32014"
+      },
+      {
+        "code": "IGUFU39045",
+        "name": "Argilo-Minerais e Materiais Cerâmicos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39045"
+      },
+      {
+        "code": "IGUFU39046",
+        "name": "Climatologia e Mudanças Ambientais",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39046"
+      },
+      {
+        "code": "IGUFU39047",
+        "name": "Geodiversidade",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34404"
+        ],
+        "rule": "",
+        "ref": "IGUFU39047"
+      },
+      {
+        "code": "IGUFU39048",
+        "name": "Geologia de Petróleo",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34604",
+          "IGUFU34702"
+        ],
+        "rule": "",
+        "ref": "IGUFU39048"
+      },
+      {
+        "code": "IGUFU39050",
+        "name": "Geologia Estrutural Aplicada",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34604",
+          "IGUFU34706"
+        ],
+        "rule": "",
+        "ref": "IGUFU39050"
+      },
+      {
+        "code": "IGUFU39051",
+        "name": "Geologia Isotópica",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34603"
+        ],
+        "rule": "",
+        "ref": "IGUFU39051"
+      },
+      {
+        "code": "IGUFU39052",
+        "name": "Geologia Urbana",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39052"
+      },
+      {
+        "code": "IGUFU39053",
+        "name": "Introdução à Computação para Geociências",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39053"
+      },
+      {
+        "code": "IGUFU39054",
+        "name": "Legislação Ambiental e Mineral",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34602",
+          "IGUFU34604",
+          "IGUFU34702"
+        ],
+        "rule": "",
+        "ref": "IGUFU39054"
+      },
+      {
+        "code": "IGUFU39055",
+        "name": "Modelamento Geológico e Metalogenético de Depósitos Minerais",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39055"
+      },
+      {
+        "code": "IGUFU39056",
+        "name": "Petrografia de Rochas Cristalinas",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39056"
+      },
+      {
+        "code": "IGUFU39057",
+        "name": "Petrologia e Petrografia de Migmatitos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34405"
+        ],
+        "rule": "",
+        "ref": "IGUFU39057"
+      },
+      {
+        "code": "IGUFU39058",
+        "name": "Princípios de Icnologia",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39058"
+      },
+      {
+        "code": "IGUFU39059",
+        "name": "Proveniência e Diagênese de Rochas Sedimentares",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU32504"
+        ],
+        "rule": "",
+        "ref": "IGUFU39059"
+      },
+      {
+        "code": "IGUFU39060",
+        "name": "Rochas e Minerais Industriais",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU39060"
+      },
+      {
+        "code": "IGUFU39061",
+        "name": "Tópicos Avançados de Processamento Digital de Imagens de Sensoriamento Remoto e Geoprocessamento Aplicado à Geologia",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "IGUFU34702",
+          "IGUFU34705",
+          "IGUFU34805"
+        ],
+        "rule": "",
+        "ref": "IGUFU39061"
+      },
+      {
+        "code": "LIBRAS01",
+        "name": "Língua Brasileira de Sinais - Libras I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "LIBRAS01"
+      },
+      {
+        "code": "IGUFU34905",
+        "name": "Trabalho de Conclusão de Curso I",
+        "period": 9,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "Carga Horária Vencida 2685",
+        "ref": "IGUFU34905",
+        "minHours": 2685
+      },
+      {
+        "code": "IGUFU34001",
+        "name": "Trabalho de Conclusão de Curso II",
+        "period": 10,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU34905"
+        ],
+        "rule": "",
+        "ref": "IGUFU34001"
+      },
+      {
+        "code": "IGUFU34002",
+        "name": "Estágio Curricular Supervisionado",
+        "period": 10,
+        "hours": 120,
+        "kind": "Estágio Curricular",
+        "requires": [],
+        "rule": "Carga Horária Vencida 2625",
+        "ref": "IGUFU34002",
+        "minHours": 2625
+      },
+      {
+        "code": "IGUFU34101",
+        "name": "Atividades Curriculares de Extensão: Difusão do Conhecimento Geocientífico I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34101"
+      },
+      {
+        "code": "IGUFU34201",
+        "name": "Atividades Curriculares de Extensão: Difusão do Conhecimento Geocientífico II",
+        "period": 2,
+        "hours": 75,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34201"
+      },
+      {
+        "code": "IGUFU34301",
+        "name": "Atividades Curriculares de Extensão: Geodiversidade e Sociedade I",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34301"
+      },
+      {
+        "code": "IGUFU34401",
+        "name": "Atividades Curriculares de Extensão: Geodiversidade e Sociedade II",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34401"
+      },
+      {
+        "code": "IGUFU34501",
+        "name": "Atividades Curriculares de Extensão: Sustentabilidade e Geologia I",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34501"
+      },
+      {
+        "code": "IGUFU34601",
+        "name": "Atividades Curriculares de Extensão: Sustentabilidade e Geologia II",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34601"
+      },
+      {
+        "code": "IGUFU34701",
+        "name": "Atividades Curriculares de Extensão:Mineração e Sociedade I",
+        "period": 7,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34701"
+      },
+      {
+        "code": "IGUFU34801",
+        "name": "Atividades Curriculares de Extensão: Mineração Sociedade II",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU34801"
+      },
+      {
+        "code": "COMPE30002",
+        "name": "Complementação de Estudos",
+        "period": null,
+        "hours": 15,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "COMPE30002"
+      },
+      {
+        "code": "MOB001",
+        "name": "Mobilidade Acadêmica Nacional",
+        "period": null,
+        "hours": 0,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "MOB001"
+      },
+      {
+        "code": "MOB010",
+        "name": "Mobilidade Internacional",
+        "period": null,
+        "hours": 0,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "MOB010"
+      }
+    ],
+    "verification": {
+      "date": "08/12/2026",
+      "label": "Grade publicada em abril de 2026",
+      "url": "https://igesc.ufu.br/graduacao/geologia-campus-monte-carmelo/grade-curricular"
+    }
+  },
+  {
+    "key": "si",
+    "targets": {"elective": 120, "complementary": 65},
+    "name": "Sistemas de Informação",
+    "version": "2022-2",
+    "source": "https://facom.ufu.br/system/files/conteudo/projeto_pedagogico_bsi_mc_2022.pdf",
+    "note": "PPC 2022, tabelas 8–16. Inclui 120 h optativas, 65 h complementares e regularidade no ENADE.",
+    "subjects": [
+      {
+        "code": "FACOM33101",
+        "name": "Algoritmos e Programação I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM33101"
+      },
+      {
+        "code": "GSI532",
+        "name": "Fundamentos de Marketing",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI532"
+      },
+      {
+        "code": "FACOM33102",
+        "name": "Introdução aos Sistemas de Informação",
+        "period": 1,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM33102"
+      },
+      {
+        "code": "GSI505",
+        "name": "Lógica para Computação",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI505"
+      },
+      {
+        "code": "FAMAT39114",
+        "name": "Matemática Discreta",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT39114"
+      },
+      {
+        "code": "GSI509",
+        "name": "Profissão em Sistemas de Informação",
+        "period": 1,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI509"
+      },
+      {
+        "code": null,
+        "name": "Enade – Ingressante",
+        "period": 1,
+        "hours": null,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "enadeingressante"
+      },
+      {
+        "code": "FACOM33201",
+        "name": "Algoritmos e Programação II",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33101"
+        ],
+        "rule": "",
+        "ref": "FACOM33201"
+      },
+      {
+        "code": "FACOM33202",
+        "name": "Atividades Curriculares de Extensão: Informática e Sociedade",
+        "period": 2,
+        "hours": 120,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM33202"
+      },
+      {
+        "code": "FAMAT39210",
+        "name": "Cálculo Diferencial e Integral",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT39210"
+      },
+      {
+        "code": "IERI39202",
+        "name": "Fundamentos da Economia",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IERI39202"
+      },
+      {
+        "code": "GSI528",
+        "name": "Gestão Empresarial",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI528"
+      },
+      {
+        "code": "FACOM33203",
+        "name": "Sistemas Digitais",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "GSI505"
+        ],
+        "rule": "",
+        "ref": "FACOM33203"
+      },
+      {
+        "code": "FACOM33303",
+        "name": "Arquitetura e Organização de Computadores",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33203"
+        ],
+        "rule": "",
+        "ref": "FACOM33303"
+      },
+      {
+        "code": "FACOM33304",
+        "name": "Banco de Dados I",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "GSI505"
+        ],
+        "rule": "",
+        "ref": "FACOM33304"
+      },
+      {
+        "code": "GSI517",
+        "name": "Estatística",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT39210"
+        ],
+        "rule": "",
+        "ref": "GSI517"
+      },
+      {
+        "code": "FACOM33305",
+        "name": "Estrutura de Dados I",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33201"
+        ],
+        "rule": "",
+        "ref": "FACOM33305"
+      },
+      {
+        "code": "FACOM33306",
+        "name": "Fundamentos de Engenharia de Software",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33201"
+        ],
+        "rule": "",
+        "ref": "FACOM33306"
+      },
+      {
+        "code": "FACOM33307",
+        "name": "Programação Orientada a Objetos I",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33201"
+        ],
+        "rule": "",
+        "ref": "FACOM33307"
+      },
+      {
+        "code": "FACOM33406",
+        "name": "Banco de Dados II",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33304",
+          "FACOM33201"
+        ],
+        "rule": "",
+        "ref": "FACOM33406"
+      },
+      {
+        "code": "FACOM33407",
+        "name": "Estrutura de Dados II",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33305"
+        ],
+        "rule": "",
+        "ref": "FACOM33407"
+      },
+      {
+        "code": "GSI551",
+        "name": "Inteligência Artificial",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33305",
+          "GSI517"
+        ],
+        "rule": "",
+        "ref": "GSI551"
+      },
+      {
+        "code": "FACOM33408",
+        "name": "Programação Orientada a Objetos II",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33307",
+          "FACOM33304"
+        ],
+        "rule": "",
+        "ref": "FACOM33408"
+      },
+      {
+        "code": "FACOM33403",
+        "name": "Programação para Web I",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33304",
+          "FACOM33307"
+        ],
+        "rule": "",
+        "ref": "FACOM33403"
+      },
+      {
+        "code": "FACOM33404",
+        "name": "Sistemas Operacionais",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33303"
+        ],
+        "rule": "",
+        "ref": "FACOM33404"
+      },
+      {
+        "code": "FACOM33405",
+        "name": "Testes e Manutenção de Software",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33307",
+          "FACOM33306"
+        ],
+        "rule": "",
+        "ref": "FACOM33405"
+      },
+      {
+        "code": "FAMAT33304",
+        "name": "Álgebra Linear",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT33304"
+      },
+      {
+        "code": "FACOM33503",
+        "name": "Atividades Curriculares de Extensão: Popularização de Ciência e Tecnologia",
+        "period": 5,
+        "hours": 120,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM33503"
+      },
+      {
+        "code": "FACOM33504",
+        "name": "Ciência de Dados",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "GSI551"
+        ],
+        "rule": "",
+        "ref": "FACOM33504"
+      },
+      {
+        "code": "FAGEN33508",
+        "name": "Matemática Financeira e Análise de Investimento",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAGEN33508"
+      },
+      {
+        "code": "FACOM33505",
+        "name": "Modelagem de Domínio",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33408"
+        ],
+        "rule": "",
+        "ref": "FACOM33505"
+      },
+      {
+        "code": "FACOM33506",
+        "name": "Programação para Web II",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33403",
+          "FACOM33408"
+        ],
+        "rule": "",
+        "ref": "FACOM33506"
+      },
+      {
+        "code": "FACOM33507",
+        "name": "Redes de Computadores",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33203"
+        ],
+        "rule": "",
+        "ref": "FACOM33507"
+      },
+      {
+        "code": "FACOM33601",
+        "name": "Gerência de Projetos de Tecnologia da Informação",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33306"
+        ],
+        "rule": "",
+        "ref": "FACOM33601"
+      },
+      {
+        "code": "FACOM33501",
+        "name": "Interação Humano-Computador",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33403"
+        ],
+        "rule": "",
+        "ref": "FACOM33501"
+      },
+      {
+        "code": null,
+        "name": "Disciplina Optativa I",
+        "period": 6,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "disciplinaoptativai"
+      },
+      {
+        "code": "FACOM33606",
+        "name": "Pesquisa Operacional",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT33304"
+        ],
+        "rule": "",
+        "ref": "FACOM33606"
+      },
+      {
+        "code": "FACOM33402",
+        "name": "Programação para Dispositivos Móveis",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33506"
+        ],
+        "rule": "",
+        "ref": "FACOM33402"
+      },
+      {
+        "code": "FACOM33602",
+        "name": "Recuperação da Informação",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT33304",
+          "FACOM33407"
+        ],
+        "rule": "",
+        "ref": "FACOM33602"
+      },
+      {
+        "code": "GSI529",
+        "name": "Sistemas Distribuídos",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33507",
+          "FACOM33404"
+        ],
+        "rule": "",
+        "ref": "GSI529"
+      },
+      {
+        "code": "FACOM33603",
+        "name": "Atividades Curriculares de Extensão: Transformação Digital na Sociedade",
+        "period": 7,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM33603"
+      },
+      {
+        "code": "GSI536",
+        "name": "Auditoria e Segurança da Informação",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33507"
+        ],
+        "rule": "",
+        "ref": "GSI536"
+      },
+      {
+        "code": "IERI39702",
+        "name": "Economia da Inovação e Tecnologia",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "IERI39202"
+        ],
+        "rule": "",
+        "ref": "IERI39702"
+      },
+      {
+        "code": "GSI501",
+        "name": "Empreendedorismo em Informática",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI501"
+      },
+      {
+        "code": null,
+        "name": "Disciplina Optativa II",
+        "period": 7,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "disciplinaoptativaii"
+      },
+      {
+        "code": "FACOM33604",
+        "name": "Projeto Integrado de Software",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33501",
+          "FACOM33601"
+        ],
+        "rule": "",
+        "ref": "FACOM33604"
+      },
+      {
+        "code": "FACOM33701",
+        "name": "Trabalho de Conclusão de Curso I",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "1.485h",
+        "ref": "FACOM33701",
+        "minHours": 1485
+      },
+      {
+        "code": null,
+        "name": "Estágio Curricular",
+        "period": 8,
+        "hours": 320,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "1.200h",
+        "ref": "estagiocurricular",
+        "minHours": 1200
+      },
+      {
+        "code": "FACOM33801",
+        "name": "Trabalho de Conclusão de Curso II",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FACOM33701"
+        ],
+        "rule": "",
+        "ref": "FACOM33801"
+      },
+      {
+        "code": null,
+        "name": "Enade – Concluinte",
+        "period": 8,
+        "hours": null,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "enadeconcluinte"
+      },
+      {
+        "code": null,
+        "name": "Atividades Acadêmicas Complementares",
+        "period": null,
+        "hours": 65,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "atividadesacademicascomplementares"
+      },
+      {
+        "code": "FACOM39003",
+        "name": "Administração e Gerenciamento de Redes de Computadores",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39003"
+      },
+      {
+        "code": "GSI542",
+        "name": "Análise de Algoritmos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI542"
+      },
+      {
+        "code": "GSI544",
+        "name": "Bioinformática",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI544"
+      },
+      {
+        "code": "GSI547",
+        "name": "Computação Gráfica",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI547"
+      },
+      {
+        "code": "GSI549",
+        "name": "Data Warehouse",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI549"
+      },
+      {
+        "code": "FACOM39029",
+        "name": "Desenvolvimento de Projetos de Software",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39029"
+      },
+      {
+        "code": "FACOM39002",
+        "name": "Introdução à Robótica",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39002"
+      },
+      {
+        "code": "FACOM39013",
+        "name": "Introdução ao Desenvolvimento de Jogos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39013"
+      },
+      {
+        "code": "LIBRAS01",
+        "name": "Língua Brasileira de Sinais - Libras I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "linguabrasileiradesinaislibrasi"
+      },
+      {
+        "code": "GSI555",
+        "name": "Métodos Computacionais",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI555"
+      },
+      {
+        "code": "FACOM39041",
+        "name": "Modelagem de Processos de Negócio",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39041"
+      },
+      {
+        "code": null,
+        "name": "Multimídia",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "multimidia"
+      },
+      {
+        "code": "FACOM39030",
+        "name": "Processamento Digital de Imagens",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39030"
+      },
+      {
+        "code": "FACOM39506",
+        "name": "Programação Funcional",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39506"
+      },
+      {
+        "code": "GSI561",
+        "name": "Programação Paralela e Distribuída",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI561"
+      },
+      {
+        "code": "FACOM39015",
+        "name": "Projeto de Interfaces de Sistemas Web",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39015"
+      },
+      {
+        "code": "FACOM39014",
+        "name": "Resolução de Problemas",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39014"
+      },
+      {
+        "code": "GSI568",
+        "name": "Teoria da Computação",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI568"
+      },
+      {
+        "code": "GSI569",
+        "name": "Teoria dos Grafos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI569"
+      },
+      {
+        "code": "GSI581",
+        "name": "Tópicos Especiais em Algoritmos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI581"
+      },
+      {
+        "code": "FACOM39007",
+        "name": "Tópicos Especiais em Banco de Dados",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39007"
+      },
+      {
+        "code": "FACOM39031",
+        "name": "Tópicos Especiais em Ciência de Dados",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39031"
+      },
+      {
+        "code": "FACOM39037",
+        "name": "Tópicos Especiais em Comércio Eletrônico",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39037"
+      },
+      {
+        "code": "FACOM39033",
+        "name": "Tópicos Especiais em Computação I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39033"
+      },
+      {
+        "code": "FACOM39034",
+        "name": "Tópicos Especiais em Computação II",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39034"
+      },
+      {
+        "code": "FACOM39035",
+        "name": "Tópicos Especiais em Computação III",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39035"
+      },
+      {
+        "code": "FACOM39008",
+        "name": "Tópicos Especiais em Engenharia de Software",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39008"
+      },
+      {
+        "code": "GSI585",
+        "name": "Tópicos Especiais em Gestão de Projetos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI585"
+      },
+      {
+        "code": "FACOM39038",
+        "name": "Tópicos Especiais em Inteligência Artificial",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39038"
+      },
+      {
+        "code": "GSI586",
+        "name": "Tópicos Especiais em Lógica",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GSI586"
+      },
+      {
+        "code": "FACOM39032",
+        "name": "Tópicos Especiais em Matemática",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39032"
+      },
+      {
+        "code": "FACOM39039",
+        "name": "Tópicos Especiais em Programação Orientada a Objetos",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39039"
+      },
+      {
+        "code": "FACOM39009",
+        "name": "Tópicos Especiais em Programação para Internet",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39009"
+      },
+      {
+        "code": "FACOM39010",
+        "name": "Tópicos Especiais em Projeto de Software",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39010"
+      },
+      {
+        "code": "FACOM39040",
+        "name": "Tópicos Especiais em Redes de Computadores",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39040"
+      },
+      {
+        "code": "FACOM39016",
+        "name": "Tópicos Especiais em Segurança da Informação",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "FACOM39016"
+      }
+    ],
+    "verification": {
+      "date": "08/12/2026",
+      "label": "Oferta de 2026/2 · PPC 2022",
+      "url": "https://facom.ufu.br/system/files/conteudo/publicar_essa_versao.pdf"
+    }
+  },
+  {
+    "key": "fl",
+    "targets": {"elective": 225, "complementary": 80},
+    "name": "Engenharia Florestal",
+    "version": "PPC · Resolução 14/2014",
+    "source": "https://www.iciag.ufu.br/system/files/conteudo/grade_curricular_2.pdf",
+    "note": "Períodos e setas conforme a grade do ICIAG. As fichas avulsas apresentam diferenças de período para Anatomia da Madeira, Propriedades Mecânicas e Estrutura da Madeira e Projetos Florestais. O fluxo exige 225 h optativas e 80 h complementares.",
+    "subjects": [
+      {
+        "code": "ICIAG32906",
+        "name": "Biologia Celular e Tecidual",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32906"
+      },
+      {
+        "code": "FAMAT32101",
+        "name": "Matemática I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT32101"
+      },
+      {
+        "code": "IQUFU32101",
+        "name": "Química Geral e Analítica",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IQUFU32101"
+      },
+      {
+        "code": "ICIAG32101",
+        "name": "Morfologia Vegetal",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32101"
+      },
+      {
+        "code": "FECIV32101",
+        "name": "Desenho Técnico",
+        "period": 1,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FECIV32101"
+      },
+      {
+        "code": "ICIAG32102",
+        "name": "Zoologia Geral",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32102"
+      },
+      {
+        "code": "ICIAG32103",
+        "name": "Ecologia Geral",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32103"
+      },
+      {
+        "code": "INFIS32201",
+        "name": "Física",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "INFIS32201"
+      },
+      {
+        "code": "FAMAT32201",
+        "name": "Matemática II",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT32101"
+        ],
+        "rule": "",
+        "ref": "FAMAT32201"
+      },
+      {
+        "code": "FAMAT32202",
+        "name": "Estatística",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FAMAT32202"
+      },
+      {
+        "code": "INGEB32201",
+        "name": "Bioquímica",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "INGEB32201"
+      },
+      {
+        "code": "ICIAG32201",
+        "name": "Sistemática Vegetal",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32101"
+        ],
+        "rule": "",
+        "ref": "ICIAG32201"
+      },
+      {
+        "code": "INGEB32202",
+        "name": "Genética",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "INGEB32202"
+      },
+      {
+        "code": "IGUFU32201",
+        "name": "Geologia e Mineralogia",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IGUFU32201"
+      },
+      {
+        "code": "IQUFU32202",
+        "name": "Química Orgânica",
+        "period": 2,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "IQUFU32202"
+      },
+      {
+        "code": "FECIV32301",
+        "name": "Topografia e Geodésia",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FECIV32301"
+      },
+      {
+        "code": "ICIAG32301",
+        "name": "Fisiologia Vegetal",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32101",
+          "INGEB32201"
+        ],
+        "rule": "",
+        "ref": "ICIAG32301"
+      },
+      {
+        "code": "ICIAG32302",
+        "name": "Gênese, Morfologia e Classificação do Solo",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "IGUFU32201"
+        ],
+        "rule": "",
+        "ref": "ICIAG32302"
+      },
+      {
+        "code": "ICIAG32303",
+        "name": "Climatologia",
+        "period": 3,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32303"
+      },
+      {
+        "code": "ICIAG32304",
+        "name": "Metodologia Científica",
+        "period": 3,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32304"
+      },
+      {
+        "code": "ICIAG32305",
+        "name": "Física, Manejo e Conservação do Solo e da Água",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32305"
+      },
+      {
+        "code": "ICIAG32306",
+        "name": "Microbiologia Geral e do Solo",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32306"
+      },
+      {
+        "code": null,
+        "name": "Propriedades Mecânicas e Estrutura da Madeira",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "Período conforme o fluxograma. A página de fichas lista esta disciplina no 5º período.",
+        "ref": "PROP"
+      },
+      {
+        "code": "ICIAG32402",
+        "name": "Fertilidade do Solo e Nutrição de Plantas",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32302"
+        ],
+        "rule": "",
+        "ref": "ICIAG32402"
+      },
+      {
+        "code": "IGUFU32401",
+        "name": "Geoprocessamento e SIG",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV32301"
+        ],
+        "rule": "",
+        "ref": "IGUFU32401"
+      },
+      {
+        "code": "ICIAG32403",
+        "name": "Conservação e Manejo da Fauna Silvestre",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32102"
+        ],
+        "rule": "",
+        "ref": "ICIAG32403"
+      },
+      {
+        "code": "ICIAG32404",
+        "name": "Experimentação e Inferências Estatísticas",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FAMAT32202"
+        ],
+        "rule": "",
+        "ref": "ICIAG32404"
+      },
+      {
+        "code": "ICIAG32405",
+        "name": "Hidráulica e Irrigação",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32405"
+      },
+      {
+        "code": "FECIV32401",
+        "name": "Eletrificação e Construções Rurais",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV32101"
+        ],
+        "rule": "",
+        "ref": "FECIV32401"
+      },
+      {
+        "code": "ICIAG32406",
+        "name": "Dendrologia",
+        "period": 4,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32201"
+        ],
+        "rule": "",
+        "ref": "ICIAG32406"
+      },
+      {
+        "code": "ICIAG32501",
+        "name": "Anatomia da Madeira",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "PROP"
+        ],
+        "rule": "",
+        "ref": "ICIAG32501"
+      },
+      {
+        "code": "ICIAG32502",
+        "name": "Melhoramento Florestal",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "INGEB32202"
+        ],
+        "rule": "",
+        "ref": "ICIAG32502"
+      },
+      {
+        "code": "ICIAG32503",
+        "name": "Fitopatologia Geral",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32503"
+      },
+      {
+        "code": "ICIAG32504",
+        "name": "Entomologia Geral",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32102"
+        ],
+        "rule": "",
+        "ref": "ICIAG32504"
+      },
+      {
+        "code": "ICIAG32505",
+        "name": "Hidrologia de Bacias Hidrográficas",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32303"
+        ],
+        "rule": "",
+        "ref": "ICIAG32505"
+      },
+      {
+        "code": "IGUFU32501",
+        "name": "Sensoriamento Remoto",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "FECIV32301"
+        ],
+        "rule": "",
+        "ref": "IGUFU32501"
+      },
+      {
+        "code": "ICIAG32506",
+        "name": "Projetos Florestais",
+        "period": 5,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32506"
+      },
+      {
+        "code": "ICIAG32507",
+        "name": "Plantas Daninhas",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32507"
+      },
+      {
+        "code": "ICIAG32508",
+        "name": "Máquinas e Mecanização",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32508"
+      },
+      {
+        "code": "ICIAG32601",
+        "name": "Produção, Beneficiamento e Armazenamento de Sementes Florestais",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32601"
+      },
+      {
+        "code": "ICIAG32602",
+        "name": "Ética e Legislação Profissional",
+        "period": 6,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32602"
+      },
+      {
+        "code": "ICIAG32603",
+        "name": "Dendrometria",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32603"
+      },
+      {
+        "code": "ICIAG32604",
+        "name": "Ecologia Florestal",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32604"
+      },
+      {
+        "code": "ICIAG32605",
+        "name": "Patologia Florestal",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32503"
+        ],
+        "rule": "",
+        "ref": "ICIAG32605"
+      },
+      {
+        "code": "ICIAG32606",
+        "name": "Entomologia Florestal",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32504"
+        ],
+        "rule": "",
+        "ref": "ICIAG32606"
+      },
+      {
+        "code": "ICIAG32607",
+        "name": "Implantação Florestal",
+        "period": 6,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32607"
+      },
+      {
+        "code": "ICIAG32701",
+        "name": "Inventário Florestal",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32603"
+        ],
+        "rule": "",
+        "ref": "ICIAG32701"
+      },
+      {
+        "code": "ICIAG32702",
+        "name": "Viveiros Florestais",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32702"
+      },
+      {
+        "code": "ICIAG32703",
+        "name": "Proteção Florestal",
+        "period": 7,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32703"
+      },
+      {
+        "code": "ICIAG32704",
+        "name": "Colheita, Transporte e Armazenamento Florestal",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32508"
+        ],
+        "rule": "",
+        "ref": "ICIAG32704"
+      },
+      {
+        "code": "ICIAG32705",
+        "name": "Política, Certificação e Legislação Florestal",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32705"
+      },
+      {
+        "code": "ICIAG32706",
+        "name": "Sistemas Agroflorestais",
+        "period": 7,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32607"
+        ],
+        "rule": "",
+        "ref": "ICIAG32706"
+      },
+      {
+        "code": "ICIAG32707",
+        "name": "Trabalho de Conclusão de Curso I",
+        "period": 7,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32707"
+      },
+      {
+        "code": "ICIAG32801",
+        "name": "Avaliação de Impactos Ambientais e Gestão Ambiental",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32801"
+      },
+      {
+        "code": "ICIAG32802",
+        "name": "Administração e Economia de Recursos Florestais",
+        "period": 8,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32802"
+      },
+      {
+        "code": "ICIAG32803",
+        "name": "Conservação e Uso da Biodiversidade",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32803"
+      },
+      {
+        "code": "ICIAG32804",
+        "name": "Avaliação e Perícias Rurais",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32804"
+      },
+      {
+        "code": "ICIAG32805",
+        "name": "Química da Madeira",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32805"
+      },
+      {
+        "code": "ICIAG32806",
+        "name": "Tecnologia e Industrialização de Produtos Florestais",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32806"
+      },
+      {
+        "code": "ICIAG32807",
+        "name": "Parques, Jardins e Paisagismo",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32807"
+      },
+      {
+        "code": "ICIAG32901",
+        "name": "Agricultura Familiar e Extensão Rural",
+        "period": 9,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32901"
+      },
+      {
+        "code": "ICIAG32902",
+        "name": "Manejo de Florestas Nativas e Plantadas",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32902"
+      },
+      {
+        "code": "FECIV32901",
+        "name": "Saneamento Básico para o Meio Rural",
+        "period": 9,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "FECIV32901"
+      },
+      {
+        "code": "ICIAG32903",
+        "name": "Recuperação de Áreas Degradadas",
+        "period": 9,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32903"
+      },
+      {
+        "code": "ICIAG32904",
+        "name": "Unidades de Conservação",
+        "period": 9,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32904"
+      },
+      {
+        "code": "ICIAG32905",
+        "name": "Produtos Energéticos Florestais",
+        "period": 9,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32905"
+      },
+      {
+        "code": "ICIAG32001",
+        "name": "Trabalho de Conclusão de Curso II",
+        "period": 10,
+        "hours": 30,
+        "kind": "Obrigatória",
+        "requires": [
+          "ICIAG32707"
+        ],
+        "rule": "",
+        "ref": "ICIAG32001"
+      },
+      {
+        "code": "ICIAG32002",
+        "name": "Estágio Supervisionado",
+        "period": 10,
+        "hours": 280,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG32002"
+      },
+      {
+        "code": null,
+        "name": "Atividades Acadêmicas Complementares",
+        "period": 10,
+        "hours": 80,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "AAC"
+      },
+      {
+        "code": "LIBRAS01",
+        "name": "Língua Brasileira de Sinais - Libras I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "LIBRAS01"
+      },
+      {
+        "code": "INGEB39102",
+        "name": "Biotecnologia Vegetal",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "INGEB39102"
+      },
+      {
+        "code": "ICIAG39101",
+        "name": "Manejo Integrado de Pragas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39101"
+      },
+      {
+        "code": "ICIAG39102",
+        "name": "Desdobro e Secagem da Madeira",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39102"
+      },
+      {
+        "code": "ICIAG39103",
+        "name": "Cultivo de Essências Florestais",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39103"
+      },
+      {
+        "code": "ICIAG39104",
+        "name": "Ensaios e Ergonomia de Máquinas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39104"
+      },
+      {
+        "code": "ICIAG39105",
+        "name": "Biodeteriorização, Tratamento e Preservação da Madeira",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39105"
+      },
+      {
+        "code": "ICIAG39106",
+        "name": "Fitogeografia e Fitossociologia",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "ICIAG39106"
+      },
+      {
+        "code": "GAG560",
+        "name": "Adubação Verde e Plantas de Cobertura do Solo",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG560"
+      },
+      {
+        "code": "GAG569",
+        "name": "Adubos e Adubação",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG569"
+      },
+      {
+        "code": "GAG570",
+        "name": "Agricultura de Precisão",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG570"
+      },
+      {
+        "code": "GAG564",
+        "name": "Culturas Bioenergéticas",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG564"
+      },
+      {
+        "code": "GAG562",
+        "name": "Cultura de Tecidos Vegetais",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG562"
+      },
+      {
+        "code": "GAG575",
+        "name": "Empreendedorismo, Marketing e Comercialização de Produtos Agropecuários",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG575"
+      },
+      {
+        "code": "GAG566",
+        "name": "Nematologia Agrícola",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG566"
+      },
+      {
+        "code": "GAG567",
+        "name": "Plantas Medicinais e Aromáticas",
+        "period": null,
+        "hours": 30,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG567"
+      },
+      {
+        "code": "GAG561",
+        "name": "Química do Solo",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG561"
+      },
+      {
+        "code": "GAG568",
+        "name": "Sanidade de Sementes",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG568"
+      },
+      {
+        "code": "GAG563",
+        "name": "Sistemas de Cultivos",
+        "period": null,
+        "hours": 45,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "GAG563"
+      }
+    ],
+    "verification": {
+      "date": "08/12/2026",
+      "label": "Planos de ensino da coordenação",
+      "url": "https://www.iciag.ufu.br/graduacao/engenharia-florestal-monte-carmelo/planos-de-ensino"
+    }
+  },
+  {
+    "key": "ea",
+    "targets": {"elective": 240, "complementary": 300},
+    "name": "Engenharia de Agrimensura e Cartográfica",
+    "version": "2016-1",
+    "source": "https://igesc.ufu.br/system/files/conteudo/grade_e_fluxo_curricular_eac_2016-1.pdf",
+    "note": "3.825 h, com 240 h optativas e 300 h complementares. Engenharia Geoespacial é a denominação para ingressantes a partir de 2027/1, com outro PPC.",
+    "subjects": [
+      {
+        "code": "GAC001",
+        "name": "Introdução à Engenharia de Agrimensura e Cartográfica",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E1"
+      },
+      {
+        "code": null,
+        "name": "Introdução à Programação de Computadores",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E2"
+      },
+      {
+        "code": null,
+        "name": "Desenho Técnico",
+        "period": 1,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E3"
+      },
+      {
+        "code": null,
+        "name": "Cálculo Diferencial e Integral I",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E4"
+      },
+      {
+        "code": null,
+        "name": "Geometria Analítica e Álgebra Linear",
+        "period": 1,
+        "hours": 90,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E5"
+      },
+      {
+        "code": "GAC006",
+        "name": "Astronomia e Geodésia",
+        "period": 1,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E6"
+      },
+      {
+        "code": null,
+        "name": "Cartografia",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E7"
+      },
+      {
+        "code": null,
+        "name": "Física I",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E8"
+      },
+      {
+        "code": "GAC009",
+        "name": "Topografia I",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E3"
+        ],
+        "rule": "",
+        "ref": "E9"
+      },
+      {
+        "code": null,
+        "name": "Cálculo Diferencial e Integral II",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E4"
+        ],
+        "rule": "",
+        "ref": "E10"
+      },
+      {
+        "code": "GAC011",
+        "name": "Desenho Topográfico",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E3"
+        ],
+        "rule": "",
+        "ref": "E11"
+      },
+      {
+        "code": "GAC012",
+        "name": "Projeções Cartográficas",
+        "period": 2,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E3"
+        ],
+        "rule": "",
+        "ref": "E12"
+      },
+      {
+        "code": null,
+        "name": "Geologia Geral",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E13"
+      },
+      {
+        "code": null,
+        "name": "Física II",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E8"
+        ],
+        "rule": "",
+        "ref": "E14"
+      },
+      {
+        "code": "GAC015",
+        "name": "Topografia II",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E9"
+        ],
+        "rule": "",
+        "ref": "E15"
+      },
+      {
+        "code": null,
+        "name": "Cálculo Diferencial e Integral III",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E10"
+        ],
+        "rule": "",
+        "ref": "E16"
+      },
+      {
+        "code": null,
+        "name": "Estatística",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E17"
+      },
+      {
+        "code": "GAC018",
+        "name": "Cartografia Digital",
+        "period": 3,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E7"
+        ],
+        "rule": "",
+        "ref": "E18"
+      },
+      {
+        "code": null,
+        "name": "Geomorfologia e Pedologia",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E19"
+      },
+      {
+        "code": null,
+        "name": "Física III",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E8",
+          "E14"
+        ],
+        "rule": "",
+        "ref": "E20"
+      },
+      {
+        "code": "GAC021",
+        "name": "Topografia Numérica",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E15"
+        ],
+        "rule": "",
+        "ref": "E21"
+      },
+      {
+        "code": null,
+        "name": "Cálculo Diferencial e Integral IV",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E16"
+        ],
+        "rule": "",
+        "ref": "E22"
+      },
+      {
+        "code": "GAC023",
+        "name": "Programação de Computadores Aplicada à Engenharia de Agrimensura",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E2"
+        ],
+        "rule": "",
+        "ref": "E23"
+      },
+      {
+        "code": "GAC024",
+        "name": "Ajustamento de Observações",
+        "period": 4,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E17"
+        ],
+        "rule": "",
+        "ref": "E24"
+      },
+      {
+        "code": "GAC025",
+        "name": "Geodésia Aplicada",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E6"
+        ],
+        "rule": "",
+        "ref": "E25"
+      },
+      {
+        "code": "GAC026",
+        "name": "Sensoriamento Remoto",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E26"
+      },
+      {
+        "code": "GAC027",
+        "name": "Topografia de Minas e Industrial",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E21"
+        ],
+        "rule": "",
+        "ref": "E27"
+      },
+      {
+        "code": null,
+        "name": "Cálculo Numérico",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E10"
+        ],
+        "rule": "",
+        "ref": "E28"
+      },
+      {
+        "code": null,
+        "name": "Mecânica dos Fluidos",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E14"
+        ],
+        "rule": "",
+        "ref": "E29"
+      },
+      {
+        "code": null,
+        "name": "Mecânica dos Solos",
+        "period": 5,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E16"
+        ],
+        "rule": "",
+        "ref": "E30"
+      },
+      {
+        "code": "GAC031",
+        "name": "Fotogrametria",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E31"
+      },
+      {
+        "code": "GAC032",
+        "name": "Cartografia Temática",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E7"
+        ],
+        "rule": "",
+        "ref": "E32"
+      },
+      {
+        "code": "GAC033",
+        "name": "Banco de Dados I",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E2"
+        ],
+        "rule": "",
+        "ref": "E33"
+      },
+      {
+        "code": "GAC034",
+        "name": "Processamento Digital de Imagens de Satélite",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E26"
+        ],
+        "rule": "",
+        "ref": "E34"
+      },
+      {
+        "code": "GAC035",
+        "name": "Hidroclimatologia",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E35"
+      },
+      {
+        "code": null,
+        "name": "Hidráulica Geral",
+        "period": 6,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E29"
+        ],
+        "rule": "",
+        "ref": "E36"
+      },
+      {
+        "code": "GAC037",
+        "name": "Biogeografia",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E37"
+      },
+      {
+        "code": null,
+        "name": "Administração",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E38"
+      },
+      {
+        "code": "GAC039",
+        "name": "Projeto Geométrico de Estrada",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E9",
+          "E15"
+        ],
+        "rule": "",
+        "ref": "E39"
+      },
+      {
+        "code": "GAC040",
+        "name": "Saneamento Básico",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E40"
+      },
+      {
+        "code": "GAC041",
+        "name": "Sistemas de Informação Geográfica",
+        "period": 7,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E7"
+        ],
+        "rule": "",
+        "ref": "E41"
+      },
+      {
+        "code": "GAC042",
+        "name": "Agrimensura Legal",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E42"
+      },
+      {
+        "code": "GAC043",
+        "name": "Cadastro Técnico Multifinalitário",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E43"
+      },
+      {
+        "code": "GAC044",
+        "name": "Planejamento Ambiental",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E44"
+      },
+      {
+        "code": "GAC045",
+        "name": "Programação para a Internet",
+        "period": 8,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E2"
+        ],
+        "rule": "",
+        "ref": "E45"
+      },
+      {
+        "code": null,
+        "name": "Economia Rural",
+        "period": 8,
+        "hours": 45,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E46"
+      },
+      {
+        "code": null,
+        "name": "Parcelamento Territorial",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E21"
+        ],
+        "rule": "",
+        "ref": "E47"
+      },
+      {
+        "code": null,
+        "name": "Modelagem Ambiental",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E41"
+        ],
+        "rule": "",
+        "ref": "E48"
+      },
+      {
+        "code": null,
+        "name": "Educação Ambiental",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "",
+        "ref": "E49"
+      },
+      {
+        "code": "GAC050",
+        "name": "Trabalho de Conclusão de Curso I",
+        "period": 9,
+        "hours": 60,
+        "kind": "Obrigatória",
+        "requires": [
+          "E1",
+          "E6",
+          "E9",
+          "E11",
+          "E12",
+          "E15",
+          "E18",
+          "E21",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E37",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45"
+        ],
+        "rule": "1.200 h integralizadas e normas específicas do colegiado.",
+        "ref": "E50",
+        "minHours": 1200
+      },
+      {
+        "code": null,
+        "name": "Trabalho de Conclusão de Curso II",
+        "period": 10,
+        "hours": 120,
+        "kind": "Obrigatória",
+        "requires": [
+          "E50"
+        ],
+        "rule": "1.200 h integralizadas e normas específicas do colegiado.",
+        "ref": "E51",
+        "minHours": 1200
+      },
+      {
+        "code": null,
+        "name": "Estágio Supervisionado",
+        "period": 10,
+        "hours": 180,
+        "kind": "Obrigatória",
+        "requires": [],
+        "rule": "1.200 h integralizadas e normas específicas do colegiado.",
+        "ref": "E52",
+        "minHours": 1200
+      },
+      {
+        "code": null,
+        "name": "Geodésia Física",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "E6"
+        ],
+        "rule": "",
+        "ref": "geodesiafisica"
+      },
+      {
+        "code": null,
+        "name": "Análise de Rede e Roteirização",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "E41"
+        ],
+        "rule": "",
+        "ref": "analisederedeeroteirizacao"
+      },
+      {
+        "code": null,
+        "name": "Fotogrametria Digital",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "E31"
+        ],
+        "rule": "",
+        "ref": "fotogrametriadigital"
+      },
+      {
+        "code": null,
+        "name": "Construções Rurais",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "E3"
+        ],
+        "rule": "",
+        "ref": "construcoesrurais"
+      },
+      {
+        "code": null,
+        "name": "Empreendedorismo em Informática",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "empreendedorismoeminformatica"
+      },
+      {
+        "code": null,
+        "name": "Programação Orientada a Objetos I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "programacaoorientadaaobjetosi"
+      },
+      {
+        "code": null,
+        "name": "Programação Orientada a Objetos II",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "programacaoorientadaaobjetosi"
+        ],
+        "rule": "",
+        "ref": "programacaoorientadaaobjetosii"
+      },
+      {
+        "code": null,
+        "name": "Estrutura de Dados I",
+        "period": null,
+        "hours": 90,
+        "kind": "Optativa",
+        "requires": [
+          "E2"
+        ],
+        "rule": "",
+        "ref": "estruturadedadosi"
+      },
+      {
+        "code": null,
+        "name": "Banco de Dados II",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "E33"
+        ],
+        "rule": "",
+        "ref": "bancodedadosii"
+      },
+      {
+        "code": null,
+        "name": "Estrutura de Dados II",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [
+          "estruturadedadosi"
+        ],
+        "rule": "",
+        "ref": "estruturadedadosii"
+      },
+      {
+        "code": null,
+        "name": "Organização e Recuperação da Informação",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "organizacaoerecuperacaodainformacao"
+      },
+      {
+        "code": null,
+        "name": "Introdução aos Sistemas de Informação",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "introducaoaossistemasdeinformacao"
+      },
+      {
+        "code": null,
+        "name": "Modelagem de Software",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "modelagemdesoftware"
+      },
+      {
+        "code": null,
+        "name": "Língua Brasileira de Sinais – LIBRAS I",
+        "period": null,
+        "hours": 60,
+        "kind": "Optativa",
+        "requires": [],
+        "rule": "",
+        "ref": "linguabrasileiradesinaislibrasi"
+      }
+    ],
+    "verification": {
+      "date": "08/12/2026",
+      "label": "Transição para Engenharia Geoespacial",
+      "url": "https://igesc.ufu.br/graduacao/engenharia-de-agrimensura-e-cartografica-campus-monte-carmelo"
+    }
+  },
+  {
+    "key": "esp",
+    "targets": {"elective": 120, "complementary": 60},
+    "name": "Engenharia Geoespacial",
+    "version": "2027-1",
+    "effectiveFrom": 4054,
+    "source": "https://www.igesc.ufu.br/system/files/conteudo/fluxo_curricular_engenharia_geoespacial_ufu_2027-1.pdf",
+    "subjects": [
+      {
+        "name": "Cartografia",
+        "ref": "cartografia",
+        "code": null,
+        "hours": 60,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Desenho Topográfico",
+        "ref": "desenho-topografico",
+        "code": null,
+        "hours": 60,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Geometria Analítica e Álgebra Linear",
+        "ref": "geometria-analitica-e-algebra-linear",
+        "code": null,
+        "hours": 60,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Introdução ao Cálculo",
+        "ref": "introducao-ao-calculo",
+        "code": null,
+        "hours": 30,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Introdução à Engenharia Geoespacial",
+        "ref": "introducao-a-engenharia-geoespacial",
+        "code": null,
+        "hours": 30,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Introdução à Programação de Computadores",
+        "ref": "introducao-a-programacao-de-computadores",
+        "code": null,
+        "hours": 60,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Cálculo I",
+        "ref": "calculo-i",
+        "code": null,
+        "hours": 60,
+        "period": 2,
+        "requires": [
+          "introducao-ao-calculo"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Ciências da Terra",
+        "ref": "ciencias-da-terra",
+        "code": null,
+        "hours": 60,
+        "period": 2,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Física I",
+        "ref": "fisica-i",
+        "code": null,
+        "hours": 60,
+        "period": 2,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Programação de Computadores Aplicada à Engenharia Geoespacial",
+        "ref": "programacao-de-computadores-aplicada-a-engenharia-geoespacial",
+        "code": null,
+        "hours": 60,
+        "period": 2,
+        "requires": [
+          "introducao-a-programacao-de-computadores"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Projeções Cartográficas",
+        "ref": "projecoes-cartograficas",
+        "code": null,
+        "hours": 60,
+        "period": 2,
+        "requires": [
+          "cartografia"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Topografia I",
+        "ref": "topografia-i",
+        "code": null,
+        "hours": 60,
+        "period": 2,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Banco de Dados I",
+        "ref": "banco-de-dados-i",
+        "code": null,
+        "hours": 60,
+        "period": 3,
+        "requires": [
+          "introducao-a-programacao-de-computadores"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Cálculo II",
+        "ref": "calculo-ii",
+        "code": null,
+        "hours": 60,
+        "period": 3,
+        "requires": [
+          "calculo-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Economia Rural",
+        "ref": "economia-rural",
+        "code": null,
+        "hours": 45,
+        "period": 3,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Estatística",
+        "ref": "estatistica",
+        "code": null,
+        "hours": 60,
+        "period": 3,
+        "requires": [
+          "calculo-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Física II",
+        "ref": "fisica-ii",
+        "code": null,
+        "hours": 60,
+        "period": 3,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Topografia II",
+        "ref": "topografia-ii",
+        "code": null,
+        "hours": 60,
+        "period": 3,
+        "requires": [
+          "topografia-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Atividades Curriculares de Extensão I",
+        "ref": "atividades-curriculares-de-extensao-i",
+        "code": null,
+        "hours": 120,
+        "period": 4,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Administração",
+        "ref": "administracao",
+        "code": null,
+        "hours": 60,
+        "period": 4,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Ajustamento de Observações I",
+        "ref": "ajustamento-de-observacoes-i",
+        "code": null,
+        "hours": 60,
+        "period": 4,
+        "requires": [
+          "estatistica"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Cálculo Numérico",
+        "ref": "calculo-numerico",
+        "code": null,
+        "hours": 60,
+        "period": 4,
+        "requires": [
+          "geometria-analitica-e-algebra-linear"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Cartografia Digital",
+        "ref": "cartografia-digital",
+        "code": null,
+        "hours": 60,
+        "period": 4,
+        "requires": [
+          "projecoes-cartograficas"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Ciência de Dados",
+        "ref": "ciencia-de-dados",
+        "code": null,
+        "hours": 60,
+        "period": 4,
+        "requires": [
+          "introducao-a-programacao-de-computadores"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Topografia Numérica",
+        "ref": "topografia-numerica",
+        "code": null,
+        "hours": 60,
+        "period": 4,
+        "requires": [
+          "topografia-ii"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Ajustamento de Observações II",
+        "ref": "ajustamento-de-observacoes-ii",
+        "code": null,
+        "hours": 60,
+        "period": 5,
+        "requires": [
+          "ajustamento-de-observacoes-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Fundamentos de Visão Computacional",
+        "ref": "fundamentos-de-visao-computacional",
+        "code": null,
+        "hours": 60,
+        "period": 5,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Ciência de Dados Geoespaciais",
+        "ref": "ciencia-de-dados-geoespaciais",
+        "code": null,
+        "hours": 60,
+        "period": 5,
+        "requires": [
+          "calculo-numerico"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Sistemas de Informação Geográfica",
+        "ref": "sistemas-de-informacao-geografica",
+        "code": null,
+        "hours": 60,
+        "period": 5,
+        "requires": [
+          "cartografia-digital"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Sistemas de Referência",
+        "ref": "sistemas-de-referencia",
+        "code": null,
+        "hours": 60,
+        "period": 5,
+        "requires": [
+          "ajustamento-de-observacoes-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Topografia de Minas e Industrial",
+        "ref": "topografia-de-minas-e-industrial",
+        "code": null,
+        "hours": 60,
+        "period": 5,
+        "requires": [
+          "topografia-numerica"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Fotogrametria I",
+        "ref": "fotogrametria-i",
+        "code": null,
+        "hours": 60,
+        "period": 6,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Levantamentos Geodésicos",
+        "ref": "levantamentos-geodesicos",
+        "code": null,
+        "hours": 60,
+        "period": 6,
+        "requires": [
+          "sistemas-de-referencia"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Mecânica dos Fluidos",
+        "ref": "mecanica-dos-fluidos",
+        "code": null,
+        "hours": 60,
+        "period": 6,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Mecânica dos Solos",
+        "ref": "mecanica-dos-solos",
+        "code": null,
+        "hours": 60,
+        "period": 6,
+        "requires": [
+          "ciencias-da-terra"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Optativa 1",
+        "ref": "optativa-1",
+        "code": null,
+        "hours": 30,
+        "period": 6,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": "Conforme componente escolhido",
+        "slot": true
+      },
+      {
+        "name": "Sensoriamento Remoto I",
+        "ref": "sensoriamento-remoto-i",
+        "code": null,
+        "hours": 60,
+        "period": 6,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Banco de Dados Geoespaciais",
+        "ref": "banco-de-dados-geoespaciais",
+        "code": null,
+        "hours": 60,
+        "period": 6,
+        "requires": [
+          "sistemas-de-informacao-geografica"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Agrimensura Legal",
+        "ref": "agrimensura-legal",
+        "code": null,
+        "hours": 60,
+        "period": 7,
+        "requires": [
+          "levantamentos-geodesicos"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Cartografia Temática",
+        "ref": "cartografia-tematica",
+        "code": null,
+        "hours": 60,
+        "period": 7,
+        "requires": [
+          "sistemas-de-informacao-geografica"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Projeto e Controle de Qualidade de Sistemas Geoespaciais",
+        "ref": "projeto-e-controle-de-qualidade-de-sistemas-geoespaciais",
+        "code": null,
+        "hours": 60,
+        "period": 7,
+        "requires": [
+          "sistemas-de-referencia"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Fotogrametria II",
+        "ref": "fotogrametria-ii",
+        "code": null,
+        "hours": 60,
+        "period": 7,
+        "requires": [
+          "fotogrametria-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Optativa 2",
+        "ref": "optativa-2",
+        "code": null,
+        "hours": 30,
+        "period": 7,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": "Conforme componente escolhido",
+        "slot": true
+      },
+      {
+        "name": "Projeto Geométrico de Estradas",
+        "ref": "projeto-geometrico-de-estradas",
+        "code": null,
+        "hours": 60,
+        "period": 7,
+        "requires": [
+          "topografia-ii",
+          "fisica-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Sensoriamento Remoto II",
+        "ref": "sensoriamento-remoto-ii",
+        "code": null,
+        "hours": 60,
+        "period": 7,
+        "requires": [
+          "sensoriamento-remoto-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Atividades Curriculares de Extensão II",
+        "ref": "atividades-curriculares-de-extensao-ii",
+        "code": null,
+        "hours": 135,
+        "period": 8,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Fotogrametria III",
+        "ref": "fotogrametria-iii",
+        "code": null,
+        "hours": 60,
+        "period": 8,
+        "requires": [
+          "fotogrametria-ii"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "GeoAI Aplicada à Geoinformação",
+        "ref": "geoai-aplicada-a-geoinformacao",
+        "code": null,
+        "hours": 60,
+        "period": 8,
+        "requires": [
+          "ciencia-de-dados-geoespaciais"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Geodésia Física",
+        "ref": "geodesia-fisica",
+        "code": null,
+        "hours": 60,
+        "period": 8,
+        "requires": [
+          "levantamentos-geodesicos"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Hidráulica Geral",
+        "ref": "hidraulica-geral",
+        "code": null,
+        "hours": 60,
+        "period": 8,
+        "requires": [
+          "mecanica-dos-fluidos"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Optativa 3",
+        "ref": "optativa-3",
+        "code": null,
+        "hours": 30,
+        "period": 8,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": "Conforme componente escolhido",
+        "slot": true
+      },
+      {
+        "name": "Parcelamento Territorial",
+        "ref": "parcelamento-territorial",
+        "code": null,
+        "hours": 60,
+        "period": 8,
+        "requires": [
+          "agrimensura-legal"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Saneamento Básico",
+        "ref": "saneamento-basico",
+        "code": null,
+        "hours": 60,
+        "period": 8,
+        "requires": [
+          "mecanica-dos-fluidos"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Atividades Curriculares de Extensão III",
+        "ref": "atividades-curriculares-de-extensao-iii",
+        "code": null,
+        "hours": 135,
+        "period": 9,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Cadastro Técnico Multifinalitário",
+        "ref": "cadastro-tecnico-multifinalitario",
+        "code": null,
+        "hours": 60,
+        "period": 9,
+        "requires": [
+          "parcelamento-territorial",
+          "sistemas-de-informacao-geografica"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Optativa 4",
+        "ref": "optativa-4",
+        "code": null,
+        "hours": 30,
+        "period": 9,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": "Conforme componente escolhido",
+        "slot": true
+      },
+      {
+        "name": "Planejamento Ambiental",
+        "ref": "planejamento-ambiental",
+        "code": null,
+        "hours": 60,
+        "period": 9,
+        "requires": [
+          "cartografia-tematica"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Sistemas Geoespaciais Inteligentes e Gêmeos Digitais",
+        "ref": "sistemas-geoespaciais-inteligentes-e-gemeos-digitais",
+        "code": null,
+        "hours": 60,
+        "period": 9,
+        "requires": [
+          "ciencia-de-dados-geoespaciais",
+          "banco-de-dados-geoespaciais"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Smart Cities",
+        "ref": "smart-cities",
+        "code": null,
+        "hours": 60,
+        "period": 9,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Projeto Final de Curso I",
+        "ref": "projeto-final-de-curso-i",
+        "code": null,
+        "hours": 30,
+        "period": 9,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": "2.445 h em componentes obrigatórios dos três núcleos",
+        "minHours": 2445,
+        "hoursScope": "mandatoryCores"
+      },
+      {
+        "name": "Estágio Curricular Supervisionado",
+        "ref": "estagio-curricular-supervisionado",
+        "code": null,
+        "hours": 160,
+        "period": 10,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": "1.935 h e componentes necessários ao plano de estágio",
+        "minHours": 1935
+      },
+      {
+        "name": "Projeto Final de Curso II",
+        "ref": "projeto-final-de-curso-ii",
+        "code": null,
+        "hours": 60,
+        "period": 10,
+        "requires": [
+          "projeto-final-de-curso-i"
+        ],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "Agricultura de Precisão",
+        "ref": "agricultura-de-precisao",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [
+          "sensoriamento-remoto-i"
+        ],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Avaliação de Imóveis Urbanos e Rurais",
+        "ref": "avaliacao-de-imoveis-urbanos-e-rurais",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": "Correquisito: Cadastro Técnico Multifinalitário",
+        "corequisiteRef": "cadastro-tecnico-multifinalitario"
+      },
+      {
+        "name": "Processamento de Dados Geoespaciais Massivos em Nuvem",
+        "ref": "processamento-de-dados-geoespaciais-massivos-em-nuvem",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [
+          "sistemas-geoespaciais-inteligentes-e-gemeos-digitais"
+        ],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Interpolação Espacial",
+        "ref": "interpolacao-espacial",
+        "code": null,
+        "hours": 30,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Língua Brasileira de Sinais - Libras I",
+        "ref": "lingua-brasileira-de-sinais-libras-i",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Métodos Computacionais Aplicados à Engenharia Geoespacial",
+        "ref": "metodos-computacionais-aplicados-a-engenharia-geoespacial",
+        "code": null,
+        "hours": 30,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Métodos Computacionais Aplicados à Geodésia",
+        "ref": "metodos-computacionais-aplicados-a-geodesia",
+        "code": null,
+        "hours": 30,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Tópicos Especiais em Geoinformação e Território",
+        "ref": "topicos-especiais-em-geoinformacao-e-territorio",
+        "code": null,
+        "hours": 30,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Tópicos Especiais em Inteligência Geoespacial",
+        "ref": "topicos-especiais-em-inteligencia-geoespacial",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [
+          "sistemas-geoespaciais-inteligentes-e-gemeos-digitais"
+        ],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Tópicos Especiais em Planejamento Territorial",
+        "ref": "topicos-especiais-em-planejamento-territorial",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Tópicos Especiais em Topografia",
+        "ref": "topicos-especiais-em-topografia",
+        "code": null,
+        "hours": 30,
+        "period": null,
+        "requires": [],
+        "kind": "Optativa",
+        "rule": ""
+      },
+      {
+        "name": "Atividades Acadêmicas Complementares",
+        "ref": "atividades-academicas-complementares",
+        "code": null,
+        "hours": 60,
+        "period": null,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "ENADE – Ingressante",
+        "ref": "enade-ingressante",
+        "code": null,
+        "hours": null,
+        "period": 1,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      },
+      {
+        "name": "ENADE – Concluinte",
+        "ref": "enade-concluinte",
+        "code": null,
+        "hours": null,
+        "period": 10,
+        "requires": [],
+        "kind": "Obrigatória",
+        "rule": ""
+      }
+    ],
+    "note": "Ingresso a partir de 2027/1. Integralização: 3.865 h em dez períodos, incluindo 390 h de extensão, 120 h optativas e 60 h complementares. As optativas podem ser cursadas a partir do 2º período. Para Cartografia Digital, Estatística e Projeto Final de Curso II, o fluxo do IGESC adota a Tabela 2 do PPC. O estágio exige também a análise dos componentes necessários ao plano individual.",
+    "verification": {
+      "date": "08/12/2026",
+      "label": "Projeto pedagógico da nova edição",
+      "url": "https://igesc.ufu.br/graduacao/engenharia-geoespacial-campus-monte-carmelo/projeto-pedagogico"
+    }
+  }
+]
